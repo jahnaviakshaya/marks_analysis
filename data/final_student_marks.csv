@@ -1,0 +1,9 @@
+Name,Math,English,Science,Social,Total_Marks,Average_Marks,Percentage,Grade,Rank,Pass_Fail
+Priya,85,80,91,85,341,85.25,85.25,A+,1,Pass
+Rahul,90,72,73,88,323,80.75,80.75,A,2,Pass
+Meena,72,61,81,79,293,73.25,73.25,A,3,Pass
+Bob,76,67,61,76,280,70.0,70.0,A,4,Pass
+Arjun,72,55,73,61,261,65.25,65.25,B,5,Pass
+Kiran,67,61,58,72,258,64.5,64.5,B,6,Pass
+John,62,52,77,62,253,63.25,63.25,B,7,Pass
+Sneha,45,38,67,52,202,50.5,50.5,C,8,Fail
