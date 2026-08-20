@@ -32,3 +32,12 @@ marks_analysis/
 │   └── main.py
 │
 └── README.md
+
+Tools used:
+Python
+Pandas
+NumPy
+Matplotlib
+
+how to run:
+python src/main.py
